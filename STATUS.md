@@ -2,7 +2,7 @@
 
 **What this is:** a thin phone app for Lyceum Commons' Open rooms; details in README.md
 **State:** paused since 2026-10-02 (milestone M7). It needs the Lyceum Commons server, which is offline.
-**Updated:** 2026-11-17 by Claude
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -32,6 +32,8 @@
   `m7-wait-keep`). This session cannot delete branches.
 
 ## Log
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 - 2026-11-17 Claude: an AI agent is "they", never "it" (the handbook's
   decision 0006, at the founder's word). CLAUDE.md says "they" of Claude, and
